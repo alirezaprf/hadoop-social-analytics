@@ -1,4 +1,3 @@
-from operator import itemgetter
 import sys
 
 
@@ -9,12 +8,9 @@ def add_t(a, b):
 
 
 def print_res(word, counts):
-    print(word, end=" ")
-
-    s = sum(counts)
-    for i in counts:
-        print((i/s), end=" ")
-    print(s)
+    total = sum(counts)
+    if total:
+        print(word, *(i / total for i in counts), total, sep='\t')
 
 
 current_word = None
@@ -23,7 +19,7 @@ word = None
 for line in sys.stdin:
     line = line.strip()
 
-    word, *counts = line.split(',')
+    word, *counts = line.split('\t')
     counts = list(map(int, counts))
 
     if current_word == word:
@@ -34,5 +30,5 @@ for line in sys.stdin:
         current_count = counts
         current_word = word
 
-if current_word == word:
+if current_word is not None:
     print_res(current_word, current_count)

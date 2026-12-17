@@ -1,4 +1,3 @@
-from operator import itemgetter
 import sys
 
 
@@ -13,16 +12,16 @@ word = None
 for line in sys.stdin:
     line = line.strip()
 
-    word, *counts = line.split()
+    word, *counts = line.split('\t')
     counts = list(map(int , counts))
 
     if current_word == word:
         current_count = add_t(current_count , counts)
     else:
         if current_word:
-            print(current_word, *current_count)
+            print(current_word, *current_count, sep='\t')
         current_count = counts
         current_word = word
 
-if current_word == word:
-    print (current_word, *current_count)
+if current_word is not None:
+    print(current_word, *current_count, sep='\t')

@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="242" viewBox="0 0 720 242">
+<title>Counts by region in the fictional sample</title>
+<style>text{font:15px sans-serif;fill:#61748c}.heading{font-weight:bold;font-size:17px}</style>
+<text x="12" y="65">State field</text>
+<text x="152" y="65">California</text>
+<rect x="280" y="50" width="240" height="19" rx="4" fill="#12887b"/>
+<text x="532" y="65">2</text>
+<text x="12" y="101">State field</text>
+<text x="152" y="101">New York</text>
+<rect x="280" y="86" width="360" height="19" rx="4" fill="#12887b"/>
+<text x="652" y="101">3</text>
+<text x="12" y="137">State field</text>
+<text x="152" y="137">Texas</text>
+<rect x="280" y="122" width="120" height="19" rx="4" fill="#12887b"/>
+<text x="412" y="137">1</text>
+<text x="12" y="183">Coordinates</text>
+<text x="152" y="183">California</text>
+<rect x="280" y="168" width="240" height="19" rx="4" fill="#4784d4"/>
+<text x="532" y="183">2</text>
+<text x="12" y="219">Coordinates</text>
+<text x="152" y="219">New York</text>
+<rect x="280" y="204" width="240" height="19" rx="4" fill="#4784d4"/>
+<text x="532" y="219">2</text>
+<text class="heading" x="12" y="26">Daytime keyword matches · synthetic records</text>
+</svg>
